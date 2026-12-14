@@ -41,11 +41,13 @@ S = {
  "伊東": dict(uriage=761750, shimei=11100, biyoueki=57800, hbl=0, option=52450,
              base=217100, deemed=12400, kaikin=6900, tencho=0, machida=0, wkhol=0, commute=0),
  "山口": dict(uriage=298180, shimei=1800,  biyoueki=20800, hbl=0, option=11600,
-             base=213200, deemed=12400, kaikin=0, tencho=0, machida=0, wkhol=0, commute=None),
-             # 退職。基本給は5日欠勤控除後(freee計算)。通勤=8出勤日分の実費(日額未確定)
+             base=213200, deemed=12400, kaikin=0, tencho=0, machida=0, wkhol=0, commute=3680),
+             # 退職。基本給は5日欠勤控除後(freee画面で登録→自動計算)を要反映。
+             # 通勤=海老名-町田 IC往復460×8出勤日=3,680(乗換案内確認)
  "横井": dict(uriage=656640, shimei=3300,  biyoueki=13800, hbl=0, option=25200,
              base=213200, deemed=12400, kaikin=6900, tencho=0, machida=0, wkhol=0, commute=None),
-             # 通勤=登戸-下北沢定期(前月15,197) + 登戸-町田往復×町田日数(日数未確定)
+             # 通勤=登戸-下北沢定期(前月15,197) + 登戸-町田IC往復522×11月町田勤務日数(日数未確定)
+             # => commute = 15197 + 522*machida_days
  "斉藤": dict(uriage=712660, shimei=3900,  biyoueki=54800, hbl=0, option=44100,
              base=212500, deemed=12400, kaikin=6900, tencho=0, machida=0, wkhol=5000, commute=12460),
              # 通勤=前月freee確定12,460。土日祝=全出勤5,000
